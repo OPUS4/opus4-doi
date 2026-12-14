@@ -3,11 +3,7 @@
          xsi:noNamespaceSchemaLocation="./vendor/phpunit/phpunit/phpunit.xsd"
          bootstrap="./vendor/autoload.php"
          colors="true"
-         convertErrorsToExceptions="true"
-         convertNoticesToExceptions="true"
-         convertWarningsToExceptions="true"
-         stopOnFailure="false"
-         processIsolation="false">
+         displayDetailsOnTestsThatTriggerDeprecations="true">
 
     <testsuites>
         <testsuite name="OPUS 4 DOI Test Suite">
